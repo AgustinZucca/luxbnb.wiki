@@ -17,4 +17,11 @@ Logged-in Users can
 * Reserve a spot for available dates.
 * Delete their booking.
 
+## Bookmarks
+Logged-in Users can
+* Bookmark a spot they find interesting.
+* Delete their bookmark.
 
+## Search
+Users can
+* Search for spots based on country.
