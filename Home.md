@@ -1,1 +1,1 @@
-Welcome to the airbnbclone wiki!
+# Welcome to the LuxBnb wiki!
